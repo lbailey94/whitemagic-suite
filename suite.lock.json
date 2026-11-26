@@ -1,0 +1,66 @@
+{
+  "schema": "whitemagic-suite-lock/1.0",
+  "suite_version": "1.0.0",
+  "max_bundle_bytes": 100000000,
+  "wm_sandbox_sha256": "1d05bdea4652df9f5ef0cfff95421686c90e6ddeb26f4d600326df210625a549",
+  "components": {
+    "whitemagic-core": {
+      "path_rel": "WHITEMAGIC/WMv10",
+      "repo_url": "https://github.com/lbailey94/whitemagic.git",
+      "commit": "5c471ea865ec34ded99f5251d84ec7bf63701dc8",
+      "role": "Gen3 LMDB Substrate, Grimoire v2 (wm-grimoire-profile/1.1), MCP server, and wm doctor --suite",
+      "bundle_flavors": ["src", "linux-x86_64-full"]
+    },
+    "whitemagic-agy-kit": {
+      "path_rel": "whitemagic-agy-kit",
+      "repo_url": "https://github.com/lbailey94/whitemagic-agy-kit.git",
+      "commit": "59165d320ee6ef213044af528f18df2d003988cc",
+      "role": "Multi-host AGY/Codex/Cursor harness, wm-squeeze, wm_fast MCP, wm-handoff, wm-cpr-bridge, wm-sidecar",
+      "bundle_flavors": ["src", "linux-x86_64-harness", "linux-x86_64-full"]
+    },
+    "mandala-gate-lite": {
+      "path_rel": "MANDALA_OS/gate-lite",
+      "repo_url": "https://github.com/lbailey94/mandala.git",
+      "commit": "a6922516043a0fc6b391918285f3303da88d8d81",
+      "role": "Kernel-confined runner profiles (Landlock + bwrap), fail-closed gate-lite controller, PROVENANCE.json",
+      "bundle_flavors": ["src", "linux-x86_64-harness", "linux-x86_64-full"]
+    },
+    "wm3-tui": {
+      "path_rel": "wm3-tui",
+      "repo_url": "local://wm3-tui",
+      "commit": "699571151da5ab76a5a2c75827ae38dab11c3b85",
+      "role": "Terminal operator cockpit (/grimoire, /receipts, /sandbox) and Rust wm-sandbox Landlock supervisor",
+      "bundle_flavors": ["src", "linux-x86_64-harness", "linux-x86_64-full"]
+    },
+    "continuity-receipt": {
+      "path_rel": "continuity-receipt",
+      "repo_url": "https://github.com/lbailey94/continuity-receipt.git",
+      "commit": "19f6faf4b0c226cb7722e5ea2cc313e65f98ee22",
+      "role": "Causal Provenance Receipt (CPR v0.5 / wm-receipt/1.2) schemas and standalone verifier",
+      "bundle_flavors": ["src", "linux-x86_64-harness", "linux-x86_64-full"]
+    },
+    "whitemagic-gen4": {
+      "path_rel": "WHITEMAGIC/WMgen4",
+      "repo_url": "local://WHITEMAGIC/WMgen4",
+      "commit": "local-working-tree",
+      "role": "Gen4 speculative neuro-symbolic companion runtime (wm4-mcp)",
+      "bundle_flavors": ["src", "linux-x86_64-full"]
+    }
+  },
+  "optional_companions": {
+    "citadel-defense": {
+      "repo_url": "https://github.com/lbailey94/citadel-defense.git",
+      "commit": "2dba1c5f915ff0988984dfcac6fcb681c6c21f00",
+      "role": "Optional network/perimeter defense telemetry companion"
+    },
+    "agent-memory-integrity": {
+      "repo_url": "https://github.com/lbailey94/agent-memory-integrity.git",
+      "commit": "807f204adfa944c5f7adca5ae87535e1a296bfb9",
+      "role": "Optional memory continuity audit & benchmark suite"
+    },
+    "tricameral-spores": {
+      "pull_command": "wm-models pull huginn|ravens|tricameral",
+      "role": "On-demand Safe-Rust Tricameral model weights excluded from bundles to stay strictly <100 MB"
+    }
+  }
+}
