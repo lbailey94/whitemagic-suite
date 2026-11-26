@@ -1,21 +1,21 @@
 {
   "schema": "whitemagic-suite-lock/1.0",
-  "suite_version": "1.0.0",
+  "suite_version": "1.1.0",
   "max_bundle_bytes": 100000000,
   "wm_sandbox_sha256": "1d05bdea4652df9f5ef0cfff95421686c90e6ddeb26f4d600326df210625a549",
   "components": {
     "whitemagic-core": {
       "path_rel": "WHITEMAGIC/WMv10",
       "repo_url": "https://github.com/lbailey94/whitemagic.git",
-      "commit": "5c471ea865ec34ded99f5251d84ec7bf63701dc8",
-      "role": "Gen3 LMDB Substrate, Grimoire v2 (wm-grimoire-profile/1.1), MCP server, and wm doctor --suite",
+      "commit": "14f3cdcf63df44d0de16ab9796924384b61666d4",
+      "role": "Gen3 LMDB Substrate, Grimoire v2 (wm-grimoire-profile/1.1 + Neon 100k/120k rollover), MCP server, and wm doctor --suite",
       "bundle_flavors": ["src", "linux-x86_64-full"]
     },
     "whitemagic-agy-kit": {
       "path_rel": "whitemagic-agy-kit",
       "repo_url": "https://github.com/lbailey94/whitemagic-agy-kit.git",
-      "commit": "59165d320ee6ef213044af528f18df2d003988cc",
-      "role": "Multi-host AGY/Codex/Cursor harness, wm-squeeze, wm_fast MCP, wm-handoff, wm-cpr-bridge, wm-sidecar",
+      "commit": "1ab5cbeb5de869dcad2e2d93023375148b1d6344",
+      "role": "Multi-host AGY/Codex/Cursor harness v4.7.0, wm-squeeze, wm_fast MCP, wm-handoff spool/flush, wm-cpr-bridge, Cursor-style wm-sidecar cockpit",
       "bundle_flavors": ["src", "linux-x86_64-harness", "linux-x86_64-full"]
     },
     "mandala-gate-lite": {
